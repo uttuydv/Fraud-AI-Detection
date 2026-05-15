@@ -1,0 +1,13 @@
+version: "3.9"
+services:
+  api:
+    build: ./backend
+    container_name: fraudguard-api
+    ports: ["8000:8000"]
+    environment:
+      - SECRET_KEY=local-dev-secret-change-me
+      - CORS_ORIGINS=http://localhost:5173,http://localhost:3000
+    volumes:
+      - ./backend/models:/app/models
+      - ./backend/data:/app/data
+    restart: unless-stopped

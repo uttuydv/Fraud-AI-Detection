@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# ML artifacts (regenerable)
+backend/models/*.joblib
+backend/models/*.keras
+backend/models/metrics.json
+backend/data/*.csv
+*.db
+
+# Node / frontend
+node_modules/
+dist/
+.vite/
+
+# Env / IDE / OS
+.env
+.env.local
+.idea/
+.vscode/
+.DS_Store
+*.log
